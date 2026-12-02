@@ -16,10 +16,8 @@ export function EmptyState({
   icon: Icon = Inbox,
 }: EmptyStateProps) {
   return (
-    <div className="flex flex-col items-center justify-center p-8 text-center rounded-xl border border-dashed border-border bg-card/50 my-4">
-      <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-muted text-muted-foreground mb-3">
-        <Icon className="h-6 w-6" aria-hidden="true" />
-      </div>
+    <div className="flex flex-col items-center justify-center p-8 text-center rounded-[6px] bg-card my-4">
+      <Icon className="h-6 w-6 text-muted-foreground mb-3" aria-hidden="true" />
       <h3 className="text-base font-semibold text-foreground mb-1">{title}</h3>
       {description && (
         <p className="text-sm text-muted-foreground max-w-md mb-4">{description}</p>

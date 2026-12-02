@@ -8,6 +8,9 @@ description: >-
 
 ## Cách sử dụng và phạm vi
 
+**Giảm cảm giác template/AI:** đọc [references/unslop-review.md](references/unslop-review.md) khi cải thiện giao diện đã có. Kiểm luồng trước, xóa khung/nhãn/hiệu ứng thừa có bằng chứng; giữ nhận diện và quyết định người dùng. Reference tự chứa, không bắt buộc cài skill khác.
+
+
 Đọc toàn bộ file này trước khi thiết kế. Dùng nó làm đặc tả có thể triển khai, không cần repo, file CSS, ảnh tham chiếu hay skill khác. Không cần truy cập lại website nguồn. Các URL ở cuối chỉ ghi xuất xứ, không phải dependency.
 
 **Biến thể Belish (bổ sung 09/11/2026):** khi người dùng yêu cầu giống Belish hoặc đưa `belish.net/vi/roadmap` làm tham chiếu, đọc thêm [references/belish-notebook.md](references/belish-notebook.md). Reference quy định palette, nét phác, băng dính, marker và bố cục roadmap; các lựa chọn đó ưu tiên hơn mặc định Warm/Cool và công thức bìa sách ở đây. Giữ hợp đồng semantics, state và bảo toàn dữ liệu. Với biến thể này cần mang theo thư mục `references/` khi chia sẻ skill; các chế độ Nhai cũ vẫn tự chứa trong file này.

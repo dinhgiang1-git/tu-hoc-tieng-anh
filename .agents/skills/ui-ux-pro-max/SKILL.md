@@ -19,6 +19,8 @@ Project app layout: the main background fills the available area below the topba
 
 Searchable local UI/UX guidance: 79 searchable styles (50 active), 192 product palettes and exact reasoning profiles, 74 font pairings, 119 UX guidelines, 105 curated icons, 17 GSAP presets, 25 chart types, and 22 technology stacks.
 
+For an existing Belish UI that feels generated, use the [scoped Unslop review](../nhai-ui-ux/references/unslop-review.md) before proposing another design system. Preserve identity, remove redundant containers/labels/motion, and verify detector hits against real controls and global CSS.
+
 ## When to Apply
 
 Use this Skill when the task involves **UI structure, visual design decisions, interaction patterns, or user experience quality control**: designing new pages, creating/refactoring UI components, choosing color/typography/spacing/layout systems, reviewing UI for UX/accessibility/consistency, implementing navigation/animation/responsive behavior, or improving perceived quality and usability.

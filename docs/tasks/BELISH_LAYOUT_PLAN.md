@@ -396,3 +396,16 @@ Lượt lập kế hoạch đã đối chiếu ảnh, source AppShell/AppSidebar
 - Web thật với account audit: tạo bản nháp giả chưa lưu → Đăng xuất → cảnh báo; chọn “Ở lại trang” giữ nguyên nội dung/phiên; thử lại và chọn “Rời khỏi không lưu” mới kết thúc phiên, về Login. Không lưu/nộp bản nháp thử nghiệm lên máy chủ.
 - Check sau sửa: 4 file test AccountPopover/LogoutPage/AppShell/AppSidebar, **15/15 đạt**; frontend build và lint đạt. Còn warning cũ bundle >500 kB và react-hook-form EnrollmentDialog. Không chạy full FE/backend suite trong lượt này; nhánh failure/retry được kiểm bằng HTTP mock, không tạo lỗi trên server thật.
 - Mã FE vẫn ở working tree cùng các thay đổi giao diện/auth khác đã tồn tại; không stage hàng loạt hoặc ghép task đăng ký/backend chưa nghiệm thu. Commit báo cáo này chỉ chứa tài liệu.
+
+
+## 15. Unslop pass — 02/12/2026
+
+Áp dụng `treat` mức nhẹ từ erkam yaman/unslop-anything, bản upstream commit `37c3e7987f54e4b4abb52f45e072aace97e76f0b`. Scope: Hôm nay → mở bài; phần hướng dẫn, nhập bài/media và empty state dùng chung. Giữ font/grid/tape chọn lọc, palette, route, vị trí CTA và logic học. Không thiết kế lại toàn website.
+
+- TodayPage: viền card trung tính, giữ badge trạng thái; bỏ khung accordion phụ, tape ở rail phụ và divider lặp; nhãn sentence case, icon lịch cho bài sắp tới.
+- ActivityRenderer: hướng dẫn dùng spacing thay khung lồng; bỏ chấm dirty và pulse nhãn lưu, giữ chữ trạng thái/spinner. Practice dùng PenLine; VideoPlayerEmbed bỏ hover scale thumbnail/play. EmptyState bỏ khung dashed/bóng và hộp icon lồng.
+- Bộ skill: thêm `.agents/skills/unslop-anything/` đầy đủ reference/scripts/LICENSE, ghi provenance và chỉnh frontmatter tương thích Codex; không chạy installer toàn máy hoặc thêm dependency FE. Thêm chart dự án với `Visits: off`; cập nhật Nhai/Belish, bản portable và UI/UX Pro Max để giữ lựa chọn người dùng, kiểm luồng trước và thẩm định hit detector.
+- Checks: build + lint đạt (còn warning cũ bundle >500kB và react-hook-form). TodayPage/LessonWorkspacePage/QuizActivityView: **3 file, 20/20 tests đạt**. Validator skill Unslop, Nhai và portable đạt. Detector 5 file: 13 hit trước → 1 hit sau; hit còn lại `placeholder-label` là false positive: DOM thực tế có label nối đúng textarea. Số hit không phải điểm UX; global reduced-motion cũng là ngoại lệ phải đọc trong context.
+- Web thật: account audit, Today và workspace sáng/tối, 1280×720 và kiểm overflow tại 1920×1080; sidebar mở/thu, accordion mở/đóng. Nhập bản nháp giả → đổi nhiệm vụ → quay lại còn nội dung; sau đó xóa nội dung thử, không lưu/nộp hoặc đổi dữ liệu học. Không nút thiếu tên trong màn Today đã quan sát; không tràn main/document ở kích thước đã đo.
+- Chưa kiểm: mobile (hoãn theo AGENTS), zoom 200%, screen reader/Lighthouse, profiling, toàn bộ màn/trạng thái và phát media bên thứ ba. Reviewer độc lập không truy cập được browser của phiên chính; không tính là đạt. Đây là nghiệm thu scoped, không phải chứng nhận accessibility/hiệu năng toàn sản phẩm.
+- Commit chỉ gồm bộ skill, chart, báo cáo và EmptyState độc lập đã review. Bốn file học còn lại chồng trên triển khai Belish chưa commit từ trước, có dependency như Card mới; giữ working tree, không stage cả task cũ/backend/auth chưa nghiệm thu.
